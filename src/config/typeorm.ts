@@ -16,7 +16,7 @@ const config = {
     database: process.env.DATABASE_DB,
     //url_int:process.env.DATABASE_INTERNAL_UR,
     //url_ext: process.env.DATABASE_EXTERNAL_EXT,
-    entities: [__dirname + 'dist/../Entidades/*.entity.{ts,js}'],
+    //entities: [__dirname + 'dist/../Entidades/*.entity.{ts,js}'],
     migrations: [__dirname + 'dist/../Migraciones/*.{ts,.js}'],
     autoLoadEntities:true,
     synchronize: true,
